@@ -1,0 +1,9 @@
+{
+  "api_key": "sk-cp-xxxxxxxxxx",
+  "voice_id": "ab7cc7d5ad068cd2fdebfdf616b0c241",
+  "endpoint": "https://api.minimax.chat",
+  "backup_endpoint": "https://api-bj.minimaxi.com",
+  "model": "speech-2.8-hd",
+  "speed": 1.1,
+  "voice_name": "Tingting"
+}

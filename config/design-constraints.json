@@ -1,0 +1,71 @@
+{
+  "canvas": {
+    "width": 1080,
+    "height": 1440,
+    "description": "3:4竖屏视频画布"
+  },
+
+  "safeZone": {
+    "top": 200,
+    "bottom": 400,
+    "left": 80,
+    "right": 80,
+    "availableWidth": 920,
+    "availableHeight": 840,
+    "description": "内容安全区，考虑画中画和字幕"
+  },
+
+  "typography": {
+    "scale": 1.333,
+    "baseSize": 40,
+    "sizes": {
+      "hero": 127,
+      "h1": 95,
+      "h2": 71,
+      "h3": 53,
+      "body": 40,
+      "caption": 30
+    },
+    "maxCharsPerLine": {
+      "hero": 8,
+      "h1": 10,
+      "h2": 15,
+      "body": 20
+    }
+  },
+
+  "spacing": {
+    "unit": 8,
+    "scale": [8, 16, 24, 32, 40, 48, 64, 80]
+  },
+
+  "layoutRules": {
+    "flow": {
+      "maxSteps": 4,
+      "horizontal": {
+        "maxWidth": 920,
+        "minStepWidth": 150,
+        "maxStepWidth": 200,
+        "gap": 20
+      },
+      "vertical": {
+        "maxWidth": 700,
+        "stepHeight": 60,
+        "gap": 16
+      },
+      "autoSwitch": {
+        "threshold": 920,
+        "description": "如果横向布局超过920px，自动切换为竖向"
+      }
+    },
+    "comparison": {
+      "maxWidth": 900,
+      "horizontal": {
+        "maxItemsPerSide": 3
+      },
+      "vertical": {
+        "maxItemsPerSide": 5
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "xiaohongshu": {
+    "account": "陈踢踢",
+    "resolution": "1080x1440",
+    "aspect_ratio": "3:4",
+    "format": "mp4"
+  },
+  "douyin": {
+    "account": "待激活",
+    "resolution": "1080x1920",
+    "aspect_ratio": "9:16",
+    "format": "mp4"
+  },
+  "weixin_channels": {
+    "account": "待开通",
+    "resolution": "1080x1920",
+    "aspect_ratio": "9:16",
+    "format": "mp4"
+  }
+}
